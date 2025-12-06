@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_kelola_laporan"
+        android:icon="@drawable/report_icon"
+        android:title="Laporan" />
+
+    <item
+        android:id="@+id/nav_kelola_barang"
+        android:icon="@drawable/box_icon"
+        android:title="Barang" />
+
+    <item
+        android:id="@+id/nav_kelola_user"
+        android:icon="@drawable/users_icon"
+        android:title="User" />
+
+    <item
+        android:id="@+id/nav_admin_profil"
+        android:icon="@drawable/profil_icon"
+        android:title="Profil" />
+
+</menu>

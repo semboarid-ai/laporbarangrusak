@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white_bg">
+
+    <!-- Input Nama -->
+    <EditText
+        android:id="@+id/etNamaEdit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nama baru"
+        android:inputType="textPersonName"
+        android:textColor="@color/black_1"
+        android:textColorHint="@color/gray_light"
+        android:backgroundTint="@color/green_accent"
+        android:padding="10dp"
+        android:background="@drawable/bg_edittext" />
+
+    <!-- Input Email -->
+    <EditText
+        android:id="@+id/etEmailEdit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Email baru"
+        android:inputType="textEmailAddress"
+        android:layout_marginTop="12dp"
+        android:textColor="@color/black_1"
+        android:textColorHint="@color/gray_light"
+        android:backgroundTint="@color/green_accent"
+        android:padding="10dp"
+        android:background="@drawable/bg_edittext" />
+
+    <!-- Input Password -->
+    <EditText
+        android:id="@+id/etPasswordEdit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Password baru"
+        android:inputType="textPassword"
+        android:layout_marginTop="12dp"
+        android:textColor="@color/black_1"
+        android:textColorHint="@color/gray_light"
+        android:backgroundTint="@color/green_accent"
+        android:padding="10dp"
+        android:background="@drawable/bg_edittext" />
+
+</LinearLayout>

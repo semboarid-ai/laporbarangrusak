@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "389575206417",
+    "firebase_url": "https://pelaporan-app-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "pelaporan-app",
+    "storage_bucket": "pelaporan-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:389575206417:android:4de5b51ed76ecfc01bb3b0",
+        "android_client_info": {
+          "package_name": "com.example.barangrusak"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAS8MGnsThwAP1UvG1k2urLXEqcofGQUvE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
